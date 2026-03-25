@@ -1,0 +1,23 @@
+ Task 5 – To-Do List Web Application (Final Project)
+
+## Internship
+This project is part of my **45 Days Web Development Internship** at ApexPlanet Software Pvt. Ltd.
+
+## Project Description
+In this final task, I developed a **To-Do List Web Application** using HTML, CSS, and JavaScript.  
+This project integrates all the concepts learned throughout the internship and focuses on building a complete and functional web application.
+
+## Features
+- Add new tasks
+- Delete tasks by clicking on them
+- Data persistence using Local Storage
+- Simple and user-friendly interface
+- Works even after page refresh
+- Lightweight and fast performance
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## Project Structure
